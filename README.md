@@ -110,6 +110,13 @@ Architected a **multi-department campus network topology** for 100+ end-devices 
 
 [![View on GitHub](https://img.shields.io/badge/View%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FahimShahriarOvi/project-university-network)
 
+### 💬 Multi-Client Group Chat Application
+> *Java · TCP Sockets · Multithreading — September 2023*
+ 
+Developed a **real-time, multi-client chat application** using Java and TCP socket programming. Implemented concurrent client handling, user authentication, and message broadcasting using **multithreading**, with persistent account storage, activity logging, and server-side join/leave notifications.
+ 
+[![View on GitHub](https://img.shields.io/badge/View%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FahimShahriarOvi/OOP_Project_Chat_System)
+
 ---
 
 ## `$ cat certificates.txt`
